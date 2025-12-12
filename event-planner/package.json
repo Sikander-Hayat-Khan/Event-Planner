@@ -1,6 +1,6 @@
 {
   "name": "event-planner",
-  "homepage": "https://github.com/Sikander-Hayat-Khan/Event-Planner.git",
+  "homepage": "https://sikander-hayat-khan.github.io/Event-Planner/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "lucide-react": "^0.560.0",
